@@ -1,0 +1,19 @@
+<manifest package="com.sensoros"
+ xmlns:android="http://schemas.android.com/apk/res/android">
+
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+<uses-permission android:name="android.permission.BLUETOOTH"/>
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+
+<application android:label="SensorOS">
+<activity android:name=".ui.MainActivity">
+<intent-filter>
+<action android:name="android.intent.action.MAIN"/>
+<category android:name="android.intent.category.LAUNCHER"/>
+</intent-filter>
+</activity>
+
+<service android:name=".service.SensorService"/>
+</application>
+</manifest>
